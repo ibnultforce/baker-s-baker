@@ -1,0 +1,35 @@
+/* The header and footer copied from index.html by scripts/edit-page.js. Scoped to .imported-chrome; regenerate it by converting again. */
+body:has(.imported-page) [data-chrome-spacer] { display: none; }
+/* The site's own styles don't apply inside .imported-chrome. */
+:where(.imported-chrome) { all: initial; display: block; margin: 0; }
+:where(.imported-chrome *:not(svg, svg *)) { all: revert; }
+:where(.imported-chrome svg) { display: revert; vertical-align: revert; box-sizing: revert; }
+:where(.imported-chrome, .imported-chrome *)::before, :where(.imported-chrome, .imported-chrome *)::after { all: revert; }
+:where(.imported-chrome *)::marker { all: revert; }
+:where(.imported-chrome *)::placeholder { all: revert; }
+:where(.imported-chrome, .imported-chrome *)::selection { all: revert; }
+/* styles.css */
+.imported-chrome *,
+:where(.imported-chrome) { box-sizing: border-box; }
+.imported-chrome { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;line-height: 1.6;color: #222 }
+.imported-chrome header,
+.imported-chrome main,
+.imported-chrome footer { max-width: 48rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem; }
+.imported-chrome header { display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee; }
+.imported-chrome .imp-logo { font-weight: 700; color: inherit; text-decoration: none; }
+.imported-chrome nav { display: flex; gap: 1rem; }
+.imported-chrome nav a { color: #555; text-decoration: none; }
+.imported-chrome nav a[aria-current="page"] { color: #1d4ed8; font-weight: 600; }
+.imported-chrome main { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+.imported-chrome h1 { line-height: 1.2; }
+.imported-chrome a { color: #1d4ed8; }
+.imported-chrome footer { border-top: 1px solid #eee; color: #777; font-size: 0.9rem; }
+/* The page itself always shows (themes hide it until a script fades it in). */
+.imported-chrome { opacity: 1 !important; visibility: visible !important; }

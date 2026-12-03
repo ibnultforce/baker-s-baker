@@ -1,0 +1,39 @@
+/* Imported with contact.html by scripts/edit-page.js --keep-styles. Scoped to .imported-page; regenerate it by converting again. */
+/* The site's own styles don't apply inside .imported-page. */
+:where(.imported-page) { all: initial; display: block; margin: 8px; }
+:where(.imported-page *:not(svg, svg *)) { all: revert; }
+:where(.imported-page svg) { display: revert; vertical-align: revert; box-sizing: revert; }
+:where(.imported-page, .imported-page *)::before, :where(.imported-page, .imported-page *)::after { all: revert; }
+:where(.imported-page *)::marker { all: revert; }
+:where(.imported-page *)::placeholder { all: revert; }
+:where(.imported-page, .imported-page *)::selection { all: revert; }
+/* styles.css */
+.imported-page *,
+:where(.imported-page) { box-sizing: border-box; }
+.imported-page { margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #fff; }
+.imported-page header,
+.imported-page main,
+.imported-page footer { max-width: 48rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem; }
+.imported-page header { display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee; }
+.imported-page nav { display: flex; gap: 1rem; }
+.imported-page nav a { color: #555; text-decoration: none; }
+.imported-page nav a[aria-current="page"] { color: #1d4ed8; font-weight: 600; }
+.imported-page main { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+.imported-page h1 { line-height: 1.2; }
+.imported-page a { color: #1d4ed8; }
+.imported-page .imp-contact { list-style: none; padding: 0; }
+.imported-page .imp-contact li { margin-bottom: 0.5rem; }
+.imported-page footer { border-top: 1px solid #eee; color: #777; font-size: 0.9rem; }
+/* The page itself always shows (themes hide it until a script fades it in). */
+.imported-page { opacity: 1 !important; visibility: visible !important; }

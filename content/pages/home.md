@@ -1,14 +1,20 @@
 ---
-title: Baker's Baker
 slug: home
 url: /
 order: 50
-description: Under 160 characters, written for search results.
+focusKeyword: get things done
+description: Sample Co. is a small business that helps people get things done.
+metaTitle: Get Things Done Simply and On Time | Baker's Baker
+metaDescription: Sample Co. is a small business that helps people get things done, simply and on time. Learn about its approach and get in touch to discuss your needs.
+title: Home
+stylesheet: /assets/css/imported/home.css
+hideCta: true
 ---
 
-<section class="relative overflow-hidden">
-  <div class="mx-auto max-w-7xl px-5 py-20 sm:px-8 md:py-28">
-    <h1 class="max-w-3xl text-4xl font-semibold tracking-tight text-balance text-zinc-950 sm:text-5xl md:text-6xl">{{ page.title }}</h1>
-    <p class="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-600">One sentence on what this page is for.</p>
-  </div>
-</section>
+<div class="imported-page" lang="en" data-chrome-source="0133e59e59">
+<main>
+    <h1>Welcome to Sample Co.in</h1>
+    <p>We help people get things done, simply and on time.</p>
+    <p><a class="imp-button" href="/contact.html">Get in touch</a></p>
+  </main>
+</div>
